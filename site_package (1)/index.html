@@ -1,0 +1,64 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hikari — Portfólio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+        <img src="assets/profile.png" alt="Perfil" class="avatar" />
+        <div>
+          <h1>Hikari</h1>
+          <p class="muted">Underground Rules · Caruaru - PE · Entrega para todo o Brasil</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sobre" class="card">
+      <h2>Sobre</h2>
+      <p>Perfil profissional com foco em design pixel-art e presença digital. Este é um site simples, rápido e responsivo para apresentar portfólio e contatos.</p>
+    </section>
+
+    <section id="trabalhos" class="card grid-3">
+      <h2>Trabalhos</h2>
+      <div class="grid">
+        <article class="item"><h3>Projeto A</h3><p>Descrição curta do projeto A.</p></article>
+        <article class="item"><h3>Projeto B</h3><p>Descrição curta do projeto B.</p></article>
+        <article class="item"><h3>Projeto C</h3><p>Descrição curta do projeto C.</p></article>
+      </div>
+    </section>
+
+    <section id="contato" class="card">
+      <h2>Contato</h2>
+      <p>Quer trabalhar junto? Envie um e-mail para <a href="mailto:seu-email@exemplo.com">seu-email@exemplo.com</a> ou preencha o formulário abaixo.</p>
+      <form id="contactForm">
+        <label>Nome<input name="nome" required /></label>
+        <label>E-mail<input name="email" type="email" required /></label>
+        <label>Mensagem<textarea name="mensagem" rows="4" required></textarea></label>
+        <button type="submit">Enviar</button>
+      </form>
+      <p class="muted small">Ou adicione links para Instagram, GitHub, etc.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Hikari — Feito com ❤ · Deploy via GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
